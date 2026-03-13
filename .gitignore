@@ -1,0 +1,9 @@
+docs/
+*.pdf
+*.txt
+.env
+.DS_STORE
+node_modules/
+dist/
+.next/
+build/
